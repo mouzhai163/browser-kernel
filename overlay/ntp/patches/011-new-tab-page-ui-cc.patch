@@ -1,26 +1,25 @@
 diff --git a/chrome/browser/ui/webui/new_tab_page/new_tab_page_ui.cc b/chrome/browser/ui/webui/new_tab_page/new_tab_page_ui.cc
-index 8208b61bcc71b..86e7890b73970 100644
 --- a/chrome/browser/ui/webui/new_tab_page/new_tab_page_ui.cc
 +++ b/chrome/browser/ui/webui/new_tab_page/new_tab_page_ui.cc
-@@ -141,6 +141,7 @@
- #if !defined(OFFICIAL_BUILD)
- #include "chrome/browser/ui/webui/new_tab_page/foo/foo_handler.h"
- #endif
+@@ -23,6 +23,7 @@
+ #include "chrome/browser/search_engines/template_url_service_factory.h"
+ #include "chrome/browser/signin/identity_manager_factory.h"
+ #include "chrome/browser/ui/webui/cr_components/most_visited/most_visited_pref_observer.h"
 +#include "chrome/browser/ui/webui/new_tab_page/mz_ip/mz_ip_handler.h"
+ #include "chrome/browser/ui/webui/new_tab_page/action_chips/action_chips_metrics.h"
+ #include "chrome/browser/ui/webui/new_tab_page/core/new_tab_page_mojo_handlers.h"
+ #include "chrome/browser/ui/webui/new_tab_page/core/ntp_load_time_data.h"
+@@ -330,6 +331,13 @@
+ #endif  // !BUILDFLAG(IS_ANDROID)
  
- using content::BrowserContext;
- using content::WebContents;
-@@ -1064,6 +1065,13 @@ void NewTabPageUI::BindInterface(
- }
- #endif
- 
-+void NewTabPageUI::BindInterface(
+ void NewTabPageUI::BindInterface(
 +    mojo::PendingReceiver<mz_ip::mojom::MzIpHandler>
 +        pending_page_handler) {
 +  mz_ip_handler_ = std::make_unique<MzIpHandler>(
 +      std::move(pending_page_handler), profile_);
 +}
 +
- void NewTabPageUI::BindInterface(
-     mojo::PendingReceiver<ntp::tab_groups::mojom::PageHandler>
-         pending_page_handler) {
++void NewTabPageUI::BindInterface(
+     mojo::PendingReceiver<action_chips::mojom::ActionChipsHandlerFactory>
+         pending_receiver) {
+   handlers_->Bind(std::move(pending_receiver));

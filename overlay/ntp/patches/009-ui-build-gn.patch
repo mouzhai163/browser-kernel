@@ -1,12 +1,25 @@
 diff --git a/chrome/browser/ui/webui/new_tab_page/BUILD.gn b/chrome/browser/ui/webui/new_tab_page/BUILD.gn
 --- a/chrome/browser/ui/webui/new_tab_page/BUILD.gn
 +++ b/chrome/browser/ui/webui/new_tab_page/BUILD.gn
-@@ -67,6 +67,8 @@
-   sources = [
-     "new_tab_page_handler.cc",
-     "new_tab_page_ui.cc",
+@@ -250,7 +250,11 @@
+ 
+ # WebUI host implementation target (`NewTabPageUI`).
+ source_set("impl") {
+-  sources = [ "new_tab_page_ui.cc" ]
++  sources = [
 +    "mz_ip/mz_ip_handler.cc",
 +    "mz_ip/mz_ip_handler.h",
-     "untrusted_source.cc",
-   ]
-   public = [ "new_tab_page_handler.h" ]
++    "new_tab_page_ui.cc",
++  ]
+   public_deps = [
+     ":core",
+     ":new_tab_page",
+@@ -278,6 +282,8 @@
+     "//components/signin/public/identity_manager",
+     "//content/public/browser",
+     "//content/public/common",
++    "//net",
++    "//services/network/public/cpp",
+     "//services/network/public/mojom",
+     "//ui/base",
+     "//ui/webui",

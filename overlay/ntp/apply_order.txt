@@ -11,3 +11,4 @@
 010-webui-ntp-build-gn.patch
 011-new-tab-page-ui-cc.patch
 012-new-tab-page-ui-h.patch
+013-app-css.patch

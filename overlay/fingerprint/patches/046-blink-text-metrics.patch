@@ -2,10 +2,10 @@ diff --git a/third_party/blink/renderer/core/html/canvas/text_metrics.cc b/third
 index 0cc264052a4af..7cfe3bc38f5cb 100644
 --- a/third_party/blink/renderer/core/html/canvas/text_metrics.cc
 +++ b/third_party/blink/renderer/core/html/canvas/text_metrics.cc
-@@ -5,6 +5,7 @@
+@@ -4,6 +4,7 @@
+ 
  #include "third_party/blink/renderer/core/html/canvas/text_metrics.h"
  
- #include "base/numerics/checked_math.h"
 +#include "mz/fingerprint/browser_fingerprint.h"
  #include "third_party/blink/renderer/bindings/core/v8/v8_canvas_text_align.h"
  #include "third_party/blink/renderer/bindings/core/v8/v8_canvas_text_baseline.h"

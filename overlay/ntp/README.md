@@ -16,6 +16,7 @@
 | 010-webui-ntp-build-gn.patch | webui/new_tab_page/BUILD.gn 添加 mz_ip mojo 依赖 |
 | 011-new-tab-page-ui-cc.patch | new_tab_page_ui.cc 添加 MzIpHandler 实例化 |
 | 012-new-tab-page-ui-h.patch | new_tab_page_ui.h 添加 MzIpHandler 声明与成员 |
+| 013-app-css.patch | app.css 去掉 158 起新增的不透明底色（仅侧栏开启时保留），避免盖住品牌背景 |
 
 顺序见 `apply_order.txt`。
 

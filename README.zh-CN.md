@@ -94,7 +94,7 @@ MZ Browser Kernel 目前正在作为 M Z指纹浏览器 整体开源重构工作
 
 本仓库是 Simprint 团队 [simprint-browser-kernel](https://github.com/Simprint/simprint-browser-kernel)（[Simprint](https://github.com/Simprint/simprint) 的 Chromium 内核层）的二次开发版本，作为 M Z指纹浏览器 的内核独立维护。感谢原项目开源。
 
-在原项目之上的改动：移植到 Chromium 156 并加固指纹、整体改名（启动参数、可执行文件、管道名、品牌）、更换图标。原项目的名称和商标不属于本项目；保留原项目的 AGPL-3.0 许可和源码文件里已有的版权声明。
+在原项目之上的改动：移植到 Chromium 159 并加固指纹、整体改名（启动参数、可执行文件、管道名、品牌）、更换图标。原项目的名称和商标不属于本项目；保留原项目的 AGPL-3.0 许可和源码文件里已有的版权声明。
 
 ## License
 

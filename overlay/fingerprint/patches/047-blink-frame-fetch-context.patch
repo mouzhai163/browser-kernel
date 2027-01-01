@@ -31,20 +31,3 @@ diff --git a/third_party/blink/renderer/core/loader/frame_fetch_context.cc b/thi
    }
  
    if (ShouldSendClientHint(*policy, resource_origin,
-@@ -1349,6 +1354,16 @@
-   }
-   LocalFrame* frame = document_->GetFrame();
-   DCHECK(frame);
-+
-+  // Check mz configuration first
-+  std::string mz_language = mz::config::GetLanguage();
-+  if (!mz_language.empty()) {
-+    String language_str = String::FromUtf8(mz_language.c_str());
-+    String expanded_language = network_utils::ExpandLanguageList(language_str);
-+    String result = network_utils::GenerateAcceptLanguageHeader(expanded_language);
-+    return result;
-+  }
-+
-   // If accept language override from inspector emulation, set Accept-Language
-   // header as the overridden value.
-   String override_accept_language;
