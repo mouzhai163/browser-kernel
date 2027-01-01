@@ -9,10 +9,10 @@ diff --git a/services/network/network_context.cc b/services/network/network_cont
  #include "net/base/isolation_info.h"
  #include "net/base/load_flags.h"
  #include "net/base/net_errors.h"
-@@ -103,6 +104,7 @@
- #include "net/http/http_request_headers.h"
+@@ -104,6 +105,7 @@
  #include "net/http/http_server_properties.h"
  #include "net/http/http_transaction_factory.h"
+ #include "net/http/transport_security_state.h"
 +#include "net/socket/socks5_auth_cache.h"
  #include "net/log/net_log_source_type.h"
  #include "net/net_buildflags.h"

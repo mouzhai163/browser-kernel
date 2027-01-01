@@ -1,0 +1,13 @@
+diff --git a/chrome/browser/resources/new_tab_page/app.css b/chrome/browser/resources/new_tab_page/app.css
+--- a/chrome/browser/resources/new_tab_page/app.css
++++ b/chrome/browser/resources/new_tab_page/app.css
+@@ -574,6 +574,8 @@ ntp-lens-upload-dialog {
+   z-index: 1;
+ }
+ 
+-:host(:not([show-background-image_])) #rhsContent {
++/* MZ: only the threads rail needs this layer; without it, it would cover the
++ * brand background behind ntp-app. */
++:host([enable-threads-rail_]:not([show-background-image_])) #rhsContent {
+   background-color: var(--color-new-tab-page-background);
+ }

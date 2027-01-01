@@ -1,16 +1,16 @@
 diff --git a/chrome/browser/chrome_content_browser_client.cc b/chrome/browser/chrome_content_browser_client.cc
 --- a/chrome/browser/chrome_content_browser_client.cc
 +++ b/chrome/browser/chrome_content_browser_client.cc
-@@ -138,6 +138,9 @@
+@@ -140,6 +140,9 @@
  #include "chrome/browser/payments/payment_request_display_manager_factory.h"
  #include "chrome/browser/performance_manager/public/chrome_browser_main_extra_parts_performance_manager.h"
  #include "chrome/browser/performance_manager/public/chrome_content_browser_client_performance_manager_part.h"
 +#include "content/public/browser/login_delegate.h"
 +#include "mz/proxy/network_context_configurator.h"
 +#include "mz/mz_browser_context.h"
+ #include "chrome/browser/picture_in_picture/auto_picture_in_picture_tab_helper.h"
  #include "chrome/browser/picture_in_picture/picture_in_picture_window_manager.h"
  #include "chrome/browser/picture_in_picture/scoped_tuck_picture_in_picture.h"
- #include "chrome/browser/picture_in_picture/video_overlay_window.h"
 @@ -878,6 +881,29 @@
    return *s;
  }

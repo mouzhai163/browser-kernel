@@ -184,9 +184,9 @@ diff --git a/chrome/browser/ui/views/frame/browser_view.cc b/chrome/browser/ui/v
  void BrowserView::OnWidgetDestroying(views::Widget* widget) {
 +  DetachSyncInputCapture();
 +
-   DCHECK(widget_observation_.IsObservingSource(widget));
+   CHECK(widget_observation_.IsObservingSource(widget),
+         base::NotFatalUntil::M162);
    widget_observation_.Reset();
- 
 @@ -5065,6 +5190,100 @@ void BrowserView::AddedToWidget() {
    immersive_mode_controller->Init(this);
    immersive_mode_controller->AddObserver(this);

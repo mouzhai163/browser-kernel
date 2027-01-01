@@ -98,7 +98,7 @@ High-value contribution areas currently include:
 
 This repository is a derivative of [simprint-browser-kernel](https://github.com/Simprint/simprint-browser-kernel) by the Simprint team, the Chromium kernel layer of [Simprint](https://github.com/Simprint/simprint), and is maintained independently as the kernel of M Z指纹浏览器. Thanks to the original project for open-sourcing it.
 
-Changes on top of the original: Chromium 156 port with hardened fingerprints, a full rename (flags, executable, pipe names, branding) and a new icon. The original project's name and trademarks are not part of this project; the original AGPL-3.0 license and the existing copyright notices in the source files are kept.
+Changes on top of the original: Chromium 158 port with hardened fingerprints, a full rename (flags, executable, pipe names, branding) and a new icon. The original project's name and trademarks are not part of this project; the original AGPL-3.0 license and the existing copyright notices in the source files are kept.
 
 ## License
 
